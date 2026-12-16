@@ -425,6 +425,190 @@
           "description": "Rebuild your portfolio with the framework, add a projects page loaded from JSON and deploy it."
         }
       ]
+    },
+    {
+      "id": "php",
+      "title": "PHP",
+      "weeks": "4-6",
+      "summary": "Learn modern PHP 8, object-oriented programming and Composer before touching a framework.",
+      "tip": "Laravel seekhne se pehle plain PHP mein ek chhota project banayein. Is se framework ka jadu samajh aata hai.",
+      "topics": [
+        {
+          "id": "php/syntax",
+          "title": "Syntax and types",
+          "detail": "Variables, arrays, strings, functions, strict types and match expressions."
+        },
+        {
+          "id": "php/forms-requests",
+          "title": "Forms, requests and sessions",
+          "detail": "GET and POST, $_SESSION, cookies, redirects and the post/redirect/get pattern."
+        },
+        {
+          "id": "php/oop",
+          "title": "Object-oriented PHP",
+          "detail": "Classes, interfaces, traits, constructor promotion, enums and readonly properties."
+        },
+        {
+          "id": "php/composer",
+          "title": "Composer and autoloading",
+          "detail": "Install packages, PSR-4 autoloading and semantic versioning."
+        },
+        {
+          "id": "php/standards",
+          "title": "Coding standards",
+          "detail": "PSR-12 style, naming and small, focused functions."
+        },
+        {
+          "id": "php/security",
+          "title": "Security basics",
+          "detail": "Prepared statements, output escaping, password_hash, CSRF tokens and file upload checks."
+        },
+        {
+          "id": "php/errors",
+          "title": "Errors and exceptions",
+          "detail": "Exceptions, try and catch, logging, and never showing errors to users in production."
+        }
+      ],
+      "resources": [
+        {
+          "title": "PHP manual",
+          "url": "https://www.php.net/manual/en/",
+          "type": "docs"
+        },
+        {
+          "title": "PHP: The Right Way",
+          "url": "https://phptherightway.com",
+          "type": "guide"
+        },
+        {
+          "title": "PHP For Beginners (Laracasts)",
+          "url": "https://laracasts.com/series/php-for-beginners-2023-edition",
+          "type": "video",
+          "note": "Free series."
+        },
+        {
+          "title": "Composer documentation",
+          "url": "https://getcomposer.org/doc/",
+          "type": "docs"
+        },
+        {
+          "title": "PSR-12: Extended Coding Style",
+          "url": "https://www.php-fig.org/psr/psr-12/",
+          "type": "docs"
+        },
+        {
+          "title": "OWASP Cheat Sheet Series",
+          "url": "https://cheatsheetseries.owasp.org",
+          "type": "guide"
+        },
+        {
+          "title": "PHP 8 Cheatsheet",
+          "url": "https://github.com/asimcreative/php-8-cheatsheet",
+          "type": "guide"
+        }
+      ],
+      "milestone": "You can build a small PHP app with forms, sessions and a database, structured with classes and Composer autoloading, and explain how you kept it secure.",
+      "projects": [
+        {
+          "id": "php/contact-form",
+          "title": "Secure contact form",
+          "description": "A contact form with server-side validation of Pakistani mobile numbers, CSRF protection, a honeypot field and email sending."
+        },
+        {
+          "id": "php/mini-blog",
+          "title": "Mini blog without a framework",
+          "description": "Posts with create, edit and delete, a login with password_hash, and PDO prepared statements."
+        }
+      ]
+    },
+    {
+      "id": "databases",
+      "title": "Databases",
+      "weeks": "3-4",
+      "summary": "Learn SQL and MySQL properly: design tables, write queries, and keep data safe.",
+      "tip": "Har project ke liye pehle tables kaghaz par design karein. Achha database design baad ki bohat si mushkilat bacha leta hai.",
+      "topics": [
+        {
+          "id": "databases/sql-basics",
+          "title": "SQL basics",
+          "detail": "SELECT, WHERE, ORDER BY, LIMIT, INSERT, UPDATE and DELETE."
+        },
+        {
+          "id": "databases/joins-aggregates",
+          "title": "Joins and aggregates",
+          "detail": "INNER and LEFT JOIN, GROUP BY, HAVING and subqueries."
+        },
+        {
+          "id": "databases/design",
+          "title": "Schema design",
+          "detail": "Primary and foreign keys, normalisation, one-to-many and many-to-many relationships."
+        },
+        {
+          "id": "databases/indexes",
+          "title": "Indexes and EXPLAIN",
+          "detail": "Why queries get slow, composite indexes and reading EXPLAIN output."
+        },
+        {
+          "id": "databases/transactions",
+          "title": "Transactions",
+          "detail": "ACID, transactions for orders and payments, and locking basics."
+        },
+        {
+          "id": "databases/money-and-text",
+          "title": "Money and Urdu text",
+          "detail": "DECIMAL for PKR amounts, utf8mb4 for Urdu text and emoji."
+        },
+        {
+          "id": "databases/backups",
+          "title": "Backups and restores",
+          "detail": "mysqldump, automated backups and actually testing a restore."
+        },
+        {
+          "id": "databases/redis-intro",
+          "title": "Redis introduction",
+          "detail": "Key-value storage for caching, sessions and queues."
+        }
+      ],
+      "resources": [
+        {
+          "title": "SQLBolt interactive lessons",
+          "url": "https://sqlbolt.com",
+          "type": "practice"
+        },
+        {
+          "title": "MySQL Tutorial",
+          "url": "https://www.mysqltutorial.org",
+          "type": "course"
+        },
+        {
+          "title": "Use The Index, Luke",
+          "url": "https://use-the-index-luke.com",
+          "type": "book"
+        },
+        {
+          "title": "MySQL Cheatsheet",
+          "url": "https://github.com/asimcreative/mysql-cheatsheet",
+          "type": "guide"
+        },
+        {
+          "title": "Redis documentation",
+          "url": "https://redis.io/docs/latest/",
+          "type": "docs"
+        }
+      ],
+      "milestone": "You can design a schema for a small business, write joins and reports, add the right indexes, and restore the database from a backup.",
+      "projects": [
+        {
+          "id": "databases/school-fees",
+          "title": "School fee database",
+          "description": "Tables for students, classes, fee vouchers and payments in PKR, with reports for defaulters and monthly collection."
+        },
+        {
+          "id": "databases/shop-reports",
+          "title": "Shop sales reports",
+          "description": "Orders, products and customers for a small shop, with queries for top products, sales by city and cash on delivery returns."
+        }
+      ]
     }
   ]
 }
