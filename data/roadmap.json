@@ -729,6 +729,217 @@
           "description": "A token-protected API for the store with pagination, validation errors in one format and a Pest test suite."
         }
       ]
+    },
+    {
+      "id": "devops",
+      "title": "DevOps Basics",
+      "weeks": "3-4",
+      "summary": "Put your apps online yourself: shared hosting, a VPS, SSL, backups and simple automation.",
+      "tip": "Bohat se Pakistani clients cPanel shared hosting use karte hain. cPanel aur VPS dono par deploy karna seekhein.",
+      "topics": [
+        {
+          "id": "devops/linux-ssh",
+          "title": "Linux and SSH",
+          "detail": "Users, permissions, packages, SSH keys and editing files on a server."
+        },
+        {
+          "id": "devops/web-servers",
+          "title": "Nginx and PHP-FPM",
+          "detail": "Server blocks, the document root, PHP-FPM pools and reading error logs."
+        },
+        {
+          "id": "devops/shared-hosting",
+          "title": "Deploying to cPanel",
+          "detail": "Upload safely, point the domain at the public folder, set up cron and keep .env private."
+        },
+        {
+          "id": "devops/vps",
+          "title": "Deploying to a VPS",
+          "detail": "Provision a server, set up a firewall, deploy with Git and run queue workers with Supervisor."
+        },
+        {
+          "id": "devops/domains-ssl",
+          "title": "Domains and SSL",
+          "detail": "DNS records, connecting a domain, free SSL with Let's Encrypt and redirects to HTTPS."
+        },
+        {
+          "id": "devops/docker",
+          "title": "Docker basics",
+          "detail": "Images, containers, volumes and Docker Compose for a local Laravel stack."
+        },
+        {
+          "id": "devops/ci",
+          "title": "Continuous integration",
+          "detail": "Run tests automatically on every push with GitHub Actions."
+        },
+        {
+          "id": "devops/backups-monitoring",
+          "title": "Backups and monitoring",
+          "detail": "Automated database backups, uptime checks and alerts before the client notices."
+        }
+      ],
+      "resources": [
+        {
+          "title": "The Linux Command Line (free book)",
+          "url": "https://linuxcommand.org/tlcl.php",
+          "type": "book"
+        },
+        {
+          "title": "The Missing Semester of Your CS Education",
+          "url": "https://missing.csail.mit.edu",
+          "type": "course"
+        },
+        {
+          "title": "Nginx beginner's guide",
+          "url": "https://nginx.org/en/docs/beginners_guide.html",
+          "type": "docs"
+        },
+        {
+          "title": "Laravel deployment documentation",
+          "url": "https://laravel.com/docs/deployment",
+          "type": "docs"
+        },
+        {
+          "title": "DigitalOcean community tutorials",
+          "url": "https://www.digitalocean.com/community/tutorials",
+          "type": "guide"
+        },
+        {
+          "title": "Let's Encrypt: getting started",
+          "url": "https://letsencrypt.org/getting-started/",
+          "type": "docs"
+        },
+        {
+          "title": "Docker: learn",
+          "url": "https://docs.docker.com/get-started/",
+          "type": "docs"
+        },
+        {
+          "title": "GitHub Actions documentation",
+          "url": "https://docs.github.com/en/actions",
+          "type": "docs"
+        },
+        {
+          "title": "Laravel cPanel Deploy",
+          "url": "https://github.com/asimcreative/laravel-cpanel-deploy",
+          "type": "guide"
+        },
+        {
+          "title": "Ubuntu Laravel Server Setup",
+          "url": "https://github.com/asimcreative/ubuntu-laravel-server-setup",
+          "type": "guide"
+        }
+      ],
+      "milestone": "You can take a Laravel app from your laptop to a live HTTPS domain on cPanel or a VPS, with queues, scheduled tasks, backups and tests running on every push.",
+      "projects": [
+        {
+          "id": "devops/deploy-cpanel",
+          "title": "Deploy to shared hosting",
+          "description": "Deploy your store project to cPanel hosting with the public folder set up correctly, a cron entry for the scheduler and SSL."
+        },
+        {
+          "id": "devops/deploy-vps",
+          "title": "Deploy to a VPS",
+          "description": "Deploy the same app to an Ubuntu VPS with Nginx, PHP-FPM, Supervisor for queues, a firewall and nightly backups."
+        }
+      ]
+    },
+    {
+      "id": "freelancing-career",
+      "title": "Freelancing and Career",
+      "weeks": "ongoing",
+      "summary": "Turn your skills into income: a portfolio that proves your work, freelancing profiles, interviews and getting paid from abroad.",
+      "tip": "Shuru mein kam rate theek hai, lekin kaam hamesha achha karein. Reviews aur repeat clients hi asal sarmaya hain.",
+      "topics": [
+        {
+          "id": "freelancing-career/portfolio",
+          "title": "Portfolio with case studies",
+          "detail": "Three strong projects with live demos, source code and a short write-up of the problem and your solution."
+        },
+        {
+          "id": "freelancing-career/github-linkedin",
+          "title": "GitHub and LinkedIn",
+          "detail": "Pinned repositories, a clear headline, and posts about what you build."
+        },
+        {
+          "id": "freelancing-career/platform-profile",
+          "title": "Freelancing profile",
+          "detail": "One focused Upwork or Fiverr profile for a clear niche, not ten general ones."
+        },
+        {
+          "id": "freelancing-career/proposals",
+          "title": "Writing proposals",
+          "detail": "Short, specific proposals that show you read the job post."
+        },
+        {
+          "id": "freelancing-career/communication",
+          "title": "Client communication",
+          "detail": "Clear written English, regular updates, and handling time zones and scope changes."
+        },
+        {
+          "id": "freelancing-career/payments",
+          "title": "Getting paid from abroad",
+          "detail": "How payment providers and bank transfers work, keeping records, and talking to a tax adviser."
+        },
+        {
+          "id": "freelancing-career/interviews",
+          "title": "Job interviews",
+          "detail": "Practise technical questions, a take-home task and explaining your own projects."
+        },
+        {
+          "id": "freelancing-career/keep-learning",
+          "title": "Keep learning",
+          "detail": "Read release notes, contribute to open source and teach others what you learn."
+        }
+      ],
+      "resources": [
+        {
+          "title": "Freelancing Guide for Pakistani Developers",
+          "url": "https://github.com/asimcreative/freelancing-guide-pakistan",
+          "type": "guide"
+        },
+        {
+          "title": "DigiSkills.pk free training",
+          "url": "https://digiskills.pk",
+          "type": "course",
+          "note": "Government-backed free courses including freelancing."
+        },
+        {
+          "title": "Laravel Interview Guide",
+          "url": "https://github.com/asimcreative/laravel-interview-guide",
+          "type": "guide"
+        },
+        {
+          "title": "Pakistan Software Export Board",
+          "url": "https://www.pseb.org.pk",
+          "type": "guide",
+          "note": "Registration for IT companies and freelancers."
+        },
+        {
+          "title": "roadmap.sh",
+          "url": "https://roadmap.sh",
+          "type": "guide",
+          "note": "Deeper roadmaps for each specialisation."
+        }
+      ],
+      "milestone": "You have a portfolio with three real projects, a complete freelancing or job profile, and your first paid project or job offer.",
+      "projects": [
+        {
+          "id": "freelancing-career/portfolio-final",
+          "title": "Final portfolio site",
+          "description": "Your portfolio with three case studies, a contact form, fast loading on mobile and a custom domain."
+        },
+        {
+          "id": "freelancing-career/open-source",
+          "title": "First open-source contribution",
+          "description": "Fix a typo, improve docs or solve a small issue in a project you use, and get the pull request merged."
+        },
+        {
+          "id": "freelancing-career/first-client",
+          "title": "First real client",
+          "description": "Build something for a real person or business, even a small local one, and ask for a written review."
+        }
+      ]
     }
   ]
 }
