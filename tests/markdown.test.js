@@ -36,3 +36,13 @@ test('slugify matches GitHub heading anchors', () => {
   assert.equal(slugify('Stage 2: HTML and CSS'), 'stage-2-html-and-css');
   assert.equal(slugify('Stage 9: Freelancing and Career'), 'stage-9-freelancing-and-career');
 });
+
+test('README badges and stage table match the data', () => {
+  const readme = read('README.md');
+  const items = roadmap.stages.reduce((sum, stage) => sum + stage.topics.length + stage.projects.length, 0);
+  assert.ok(readme.includes(`badge/stages-${roadmap.stages.length}-`), 'stages badge');
+  assert.ok(readme.includes(`badge/checklist-${items}%20items-`), 'checklist badge');
+  roadmap.stages.forEach((stage, index) => {
+    assert.ok(readme.includes(`(ROADMAP.md#${slugify(`Stage ${index + 1}: ${stage.title}`)})`), `README links stage ${stage.id}`);
+  });
+});
