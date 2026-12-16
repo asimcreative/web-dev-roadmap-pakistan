@@ -1,9 +1,10 @@
 // Renders the roadmap as an interactive checklist. Progress is kept in
 // localStorage through the pure helpers in progress.js.
 
-import { loadProgress, nextUp, saveProgress, setDone, setStageDone, stats } from './progress.js';
+import { exportProgress, importProgress, loadProgress, nextUp, saveProgress, setDone, setStageDone, stats } from './progress.js';
 
 const THEME_KEY = 'web-dev-roadmap-pk:theme';
+const HIDE_KEY = 'web-dev-roadmap-pk:hide-done';
 const TYPE_LABELS = { course: 'Course', docs: 'Docs', guide: 'Guide', book: 'Book', practice: 'Practice', video: 'Video', tool: 'Tool' };
 
 const $ = (selector, root = document) => root.querySelector(selector);
@@ -201,6 +202,57 @@ function bindChecklist() {
   });
 }
 
+/* Export, import, reset and hide completed */
+
+function bindTools() {
+  const hide = $('#hide-done');
+  hide.checked = storage?.getItem(HIDE_KEY) === '1';
+  document.body.classList.toggle('hide-done', hide.checked);
+  hide.addEventListener('change', () => {
+    document.body.classList.toggle('hide-done', hide.checked);
+    storage?.setItem(HIDE_KEY, hide.checked ? '1' : '0');
+    setStatus(hide.checked ? 'Completed items are hidden.' : 'Showing all items.');
+  });
+
+  $('#export-progress').addEventListener('click', () => {
+    const blob = new Blob([exportProgress(state.done)], { type: 'application/json' });
+    const link = document.createElement('a');
+    link.href = URL.createObjectURL(blob);
+    link.download = 'web-dev-roadmap-progress.json';
+    document.body.append(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(link.href), 1000);
+    setStatus(`Exported ${state.done.size} completed item(s).`);
+  });
+
+  $('#import-file').addEventListener('change', async (event) => {
+    const [file] = event.target.files;
+    event.target.value = '';
+    if (!file) return;
+    try {
+      state.done = importProgress(await file.text(), state.roadmap);
+      persist();
+      refresh();
+      setStatus(`Imported ${state.done.size} completed item(s).`);
+    } catch (error) {
+      setStatus(`Import failed: ${error.message}`);
+    }
+  });
+
+  $('#reset-progress').addEventListener('click', () => {
+    if (state.done.size === 0) {
+      setStatus('There is no progress to reset.');
+      return;
+    }
+    if (!window.confirm('Reset all progress? Export first if you want a backup.')) return;
+    state.done = new Set();
+    persist();
+    refresh();
+    setStatus('Progress reset. Good luck with your fresh start!');
+  });
+}
+
 async function main() {
   initTheme();
   try {
@@ -214,7 +266,9 @@ async function main() {
   state.done = loadProgress(storage, state.roadmap);
   renderStages(state.roadmap);
   bindChecklist();
+  bindTools();
   refresh();
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
   if (!storage) setStatus('This browser blocks storage, so progress will not be remembered. Use Export to keep a copy.');
 }
 
