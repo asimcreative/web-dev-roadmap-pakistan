@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web Developer Roadmap for Pakistan: free resources, projects and a progress checklist</title>
+  <meta name="description" content="Learn web development in Pakistan step by step: HTML, CSS, JavaScript, React or Vue, PHP, MySQL, Laravel, DevOps and freelancing. Free resources, milestones, projects and a checklist that saves your progress.">
+  <meta name="author" content="Muhammad Asim Saleem">
+  <meta name="theme-color" content="#f7f8f5" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1512" media="(prefers-color-scheme: dark)">
+  <link rel="canonical" href="https://asimcreative.github.io/web-dev-roadmap-pakistan/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Web Developer Roadmap for Pakistan">
+  <meta property="og:title" content="Web Developer Roadmap for Pakistan">
+  <meta property="og:description" content="A free, step-by-step roadmap from HTML to Laravel, DevOps and freelancing, with projects for Pakistani learners and a checklist that remembers your progress.">
+  <meta property="og:url" content="https://asimcreative.github.io/web-dev-roadmap-pakistan/">
+  <meta property="og:image" content="https://asimcreative.github.io/web-dev-roadmap-pakistan/assets/og-image.svg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Web Developer Roadmap for Pakistan">
+  <meta name="twitter:description" content="HTML, CSS, JavaScript, PHP, Laravel, DevOps and freelancing: free resources, projects and a progress checklist.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LearningResource",
+    "name": "Web Developer Roadmap for Pakistan",
+    "description": "A step-by-step learning roadmap for web developers in Pakistan with free resources, milestones and projects for each stage.",
+    "url": "https://asimcreative.github.io/web-dev-roadmap-pakistan/",
+    "inLanguage": "en",
+    "isAccessibleForFree": true,
+    "educationalLevel": "Beginner to intermediate",
+    "teaches": ["HTML", "CSS", "JavaScript", "React", "Vue", "PHP", "MySQL", "Laravel", "DevOps", "Freelancing"],
+    "author": { "@type": "Person", "name": "Muhammad Asim Saleem", "url": "https://www.asimsaleem.dev" }
+  }
+  </script>
+  <script>
+    // Apply the saved or preferred theme before first paint.
+    (function () {
+      try {
+        var saved = localStorage.getItem('web-dev-roadmap-pk:theme');
+        var theme = saved || (matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        document.documentElement.setAttribute('data-theme', theme);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#stages">Skip to the roadmap</a>
+
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="./" aria-label="Web Developer Roadmap for Pakistan home">
+        <img class="brand-mark" src="assets/favicon.svg" alt="" width="28" height="28">
+        <span class="brand-text">Web Dev Roadmap <span class="brand-dim">Pakistan</span></span>
+      </a>
+      <div class="header-actions">
+        <a class="header-link" href="https://github.com/asimcreative/web-dev-roadmap-pakistan/blob/main/ROADMAP.md">Markdown</a>
+        <button class="icon-button" id="theme-toggle" type="button" aria-label="Switch to dark theme" title="Toggle theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        </button>
+        <a class="icon-button" href="https://github.com/asimcreative/web-dev-roadmap-pakistan" aria-label="Source on GitHub" title="Source on GitHub">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.7c-2.8.6-3.4-1.3-3.4-1.3-.4-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.3 1.1 2.9.8.1-.6.3-1.1.6-1.3-2.2-.3-4.6-1.1-4.6-5 0-1.1.4-2 1-2.7-.1-.3-.4-1.3.1-2.7 0 0 .8-.3 2.8 1a9.6 9.6 0 0 1 5 0c1.9-1.3 2.8-1 2.8-1 .5 1.4.2 2.4.1 2.7.6.7 1 1.6 1 2.7 0 3.9-2.3 4.7-4.6 5 .4.3.7.9.7 1.9V21c0 .3.2.6.7.5A10 10 0 0 0 12 2z"/></svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero wrap" aria-labelledby="page-title">
+      <div class="hero-text">
+        <p class="eyebrow">Free and open source &middot; 9 stages</p>
+        <h1 id="page-title">Web Developer Roadmap for Pakistan</h1>
+        <p class="lead">Learn web development step by step, from HTML and CSS to JavaScript, PHP, MySQL, Laravel, DevOps and freelancing. Every stage has free resources, a milestone and projects built for Pakistani clients. Tick items off as you go: your progress stays in this browser.</p>
+      </div>
+
+      <div class="progress-card" aria-labelledby="progress-title">
+        <h2 id="progress-title" class="visually-hidden">Your progress</h2>
+        <div class="progress-summary">
+          <div class="ring" id="overall-ring" role="img" aria-label="0 percent complete">
+            <svg viewBox="0 0 36 36" aria-hidden="true"><circle class="ring-track" cx="18" cy="18" r="15.9"/><circle class="ring-value" id="ring-value" cx="18" cy="18" r="15.9"/></svg>
+            <span class="ring-label" id="overall-percent">0%</span>
+          </div>
+          <div>
+            <p class="progress-count"><strong id="overall-count">0 of 0</strong> items done</p>
+            <p class="next-up" id="next-up">Loading the roadmap&hellip;</p>
+          </div>
+        </div>
+        <div class="toolbar" role="group" aria-label="Progress tools">
+          <label class="switch"><input type="checkbox" id="hide-done"> <span>Hide completed</span></label>
+          <button type="button" class="button" id="export-progress">Export</button>
+          <label class="button" for="import-file">Import</label>
+          <input type="file" id="import-file" accept="application/json,.json" class="visually-hidden">
+          <button type="button" class="button button-danger" id="reset-progress">Reset</button>
+        </div>
+        <p class="status" id="status" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <nav class="wrap stage-nav" aria-label="Stages">
+      <ol id="stage-nav"></ol>
+    </nav>
+
+    <div class="wrap" id="stages">
+      <noscript><p class="notice">The interactive checklist needs JavaScript. You can read the full roadmap in <a href="https://github.com/asimcreative/web-dev-roadmap-pakistan/blob/main/ROADMAP.md">ROADMAP.md</a>.</p></noscript>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-row">
+      <p>Built by <a href="https://www.asimsaleem.dev">Asim Saleem</a> &middot; <a href="https://github.com/asimcreative/web-dev-roadmap-pakistan">Source on GitHub</a> &middot; MIT License</p>
+      <p class="muted">Resources belong to their authors. Your progress is stored only in this browser.</p>
+    </div>
+  </footer>
+
+  <template id="stage-template">
+    <section class="stage">
+      <header class="stage-header">
+        <p class="stage-number"></p>
+        <h2 class="stage-title"></h2>
+        <p class="stage-meta"><span class="stage-weeks"></span> <span class="stage-progress-text"></span></p>
+        <div class="bar" aria-hidden="true"><span class="bar-value"></span></div>
+        <p class="stage-summary"></p>
+      </header>
+      <div class="stage-body">
+        <div class="stage-column">
+          <h3>Learn</h3>
+          <ul class="checklist topics"></ul>
+          <h3>Build</h3>
+          <ul class="checklist projects"></ul>
+        </div>
+        <div class="stage-column">
+          <h3>Free resources</h3>
+          <ul class="resources"></ul>
+          <div class="milestone"><h3>Milestone</h3><p class="milestone-text"></p></div>
+          <p class="tip" lang="ur-Latn"></p>
+          <button type="button" class="button stage-toggle"></button>
+        </div>
+      </div>
+    </section>
+  </template>
+</body>
+</html>

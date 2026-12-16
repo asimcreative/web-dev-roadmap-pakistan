@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0f1512"/>
+  <rect x="0" y="0" width="300" height="630" fill="#ffffff"/>
+  <rect x="300" y="0" width="900" height="630" fill="#0b6b3a"/>
+  <path d="M120 420 L170 360 L210 392 L260 320" fill="none" stroke="#0b6b3a" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="360" y="250" font-family="Segoe UI, Arial, sans-serif" font-size="68" font-weight="700" fill="#ffffff">Web Developer Roadmap</text>
+  <text x="360" y="335" font-family="Segoe UI, Arial, sans-serif" font-size="68" font-weight="700" fill="#ffffff">for Pakistan</text>
+  <text x="360" y="420" font-family="Segoe UI, Arial, sans-serif" font-size="32" fill="#d7f5e3">HTML, CSS, JavaScript, PHP, Laravel, DevOps, freelancing</text>
+  <text x="360" y="470" font-family="Segoe UI, Arial, sans-serif" font-size="32" fill="#d7f5e3">Free resources, projects and a progress checklist</text>
+</svg>
