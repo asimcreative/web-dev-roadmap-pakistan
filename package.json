@@ -24,7 +24,8 @@
   "scripts": {
     "start": "node scripts/serve.js",
     "test": "node --test \"tests/*.test.js\"",
-    "build": "node scripts/build-markdown.js"
+    "build": "node scripts/build-markdown.js",
+    "links": "node scripts/check-links.js"
   },
   "engines": {
     "node": ">=22"
