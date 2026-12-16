@@ -609,6 +609,126 @@
           "description": "Orders, products and customers for a small shop, with queries for top products, sales by city and cash on delivery returns."
         }
       ]
+    },
+    {
+      "id": "laravel",
+      "title": "Laravel",
+      "weeks": "8-10",
+      "summary": "Learn the most popular PHP framework in Pakistan's job market and build complete, tested applications.",
+      "tip": "Documentation ko apna best friend banayein. Laravel ki docs bohat saaf hain aur zyada tar sawalon ka jawab wahin hai.",
+      "topics": [
+        {
+          "id": "laravel/routing-controllers",
+          "title": "Routing and controllers",
+          "detail": "Routes, route model binding, resource controllers and middleware."
+        },
+        {
+          "id": "laravel/blade",
+          "title": "Blade templates",
+          "detail": "Layouts, components, slots and escaping output."
+        },
+        {
+          "id": "laravel/eloquent",
+          "title": "Eloquent and migrations",
+          "detail": "Models, relationships, eager loading, factories and seeders."
+        },
+        {
+          "id": "laravel/validation",
+          "title": "Validation and form requests",
+          "detail": "Form request classes, custom rules (for example CNIC and mobile numbers) and error messages."
+        },
+        {
+          "id": "laravel/auth",
+          "title": "Authentication and authorization",
+          "detail": "A starter kit, policies, gates and email verification."
+        },
+        {
+          "id": "laravel/apis",
+          "title": "APIs with Sanctum",
+          "detail": "API resources, token authentication, pagination and consistent JSON errors."
+        },
+        {
+          "id": "laravel/queues-mail",
+          "title": "Queues, mail and notifications",
+          "detail": "Send emails and SMS in the background with jobs and retries."
+        },
+        {
+          "id": "laravel/files",
+          "title": "File storage",
+          "detail": "Uploads, the public disk, S3-compatible storage and image validation."
+        },
+        {
+          "id": "laravel/testing",
+          "title": "Testing with Pest or PHPUnit",
+          "detail": "Feature tests for routes, database assertions and fakes for mail and queues."
+        },
+        {
+          "id": "laravel/frontend-stack",
+          "title": "Livewire or Inertia",
+          "detail": "Pick one: Livewire with Blade, or Inertia with your React or Vue skills."
+        }
+      ],
+      "resources": [
+        {
+          "title": "Laravel documentation",
+          "url": "https://laravel.com/docs",
+          "type": "docs"
+        },
+        {
+          "title": "30 Days to Learn Laravel (Laracasts)",
+          "url": "https://laracasts.com/series/30-days-to-learn-laravel-11",
+          "type": "video",
+          "note": "Free series."
+        },
+        {
+          "title": "Laravel starter kits",
+          "url": "https://laravel.com/docs/starter-kits",
+          "type": "docs"
+        },
+        {
+          "title": "Livewire quickstart",
+          "url": "https://livewire.laravel.com/docs/quickstart",
+          "type": "docs"
+        },
+        {
+          "title": "Pest documentation",
+          "url": "https://pestphp.com/docs/installation",
+          "type": "docs"
+        },
+        {
+          "title": "Laravel Daily",
+          "url": "https://laraveldaily.com",
+          "type": "guide"
+        },
+        {
+          "title": "Laravel Best Practices",
+          "url": "https://github.com/asimcreative/laravel-best-practices",
+          "type": "guide"
+        },
+        {
+          "title": "REST API Design Guide",
+          "url": "https://github.com/asimcreative/rest-api-design-guide",
+          "type": "guide"
+        }
+      ],
+      "milestone": "You can build a complete Laravel app with authentication, roles, a JSON API, queued emails and feature tests, and explain every part of it in an interview.",
+      "projects": [
+        {
+          "id": "laravel/clinic-booking",
+          "title": "Clinic appointment booking",
+          "description": "Doctors, time slots and patient bookings with SMS or email reminders sent from a queue, and an admin panel."
+        },
+        {
+          "id": "laravel/ecommerce-cod",
+          "title": "Online store with cash on delivery",
+          "description": "Products, cart, checkout with cash on delivery and order statuses, delivery charges by city, and an order tracking page."
+        },
+        {
+          "id": "laravel/rest-api",
+          "title": "REST API with tests",
+          "description": "A token-protected API for the store with pagination, validation errors in one format and a Pest test suite."
+        }
+      ]
     }
   ]
 }
