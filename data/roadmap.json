@@ -217,6 +217,214 @@
           "description": "A personal portfolio with an about section, skills and project cards. Host it free on GitHub Pages."
         }
       ]
+    },
+    {
+      "id": "javascript",
+      "title": "JavaScript",
+      "weeks": "6-8",
+      "summary": "Learn the language properly, then use it to make pages interactive and to talk to APIs.",
+      "tip": "Tutorial dekhne se zyada khud code likhna zaroori hai. Har concept ke baad ek chhota sa program khud banayein.",
+      "topics": [
+        {
+          "id": "javascript/fundamentals",
+          "title": "Language fundamentals",
+          "detail": "Variables, types, operators, conditions, loops and functions."
+        },
+        {
+          "id": "javascript/arrays-objects",
+          "title": "Arrays and objects",
+          "detail": "map, filter, reduce, destructuring, spread and working with JSON."
+        },
+        {
+          "id": "javascript/dom-events",
+          "title": "DOM and events",
+          "detail": "Select, create and update elements, handle clicks, input and form submit events."
+        },
+        {
+          "id": "javascript/async",
+          "title": "Asynchronous JavaScript",
+          "detail": "Callbacks, promises, async and await, and error handling with try and catch."
+        },
+        {
+          "id": "javascript/fetch-apis",
+          "title": "Fetch and APIs",
+          "detail": "Call JSON APIs, show loading and error states, and understand CORS."
+        },
+        {
+          "id": "javascript/modules-tooling",
+          "title": "Modules and tooling",
+          "detail": "ES modules, npm, package.json and a bundler such as Vite."
+        },
+        {
+          "id": "javascript/storage",
+          "title": "Browser storage",
+          "detail": "localStorage, sessionStorage and when not to store sensitive data in the browser."
+        },
+        {
+          "id": "javascript/debugging",
+          "title": "Debugging with DevTools",
+          "detail": "Console, breakpoints, the network tab and reading stack traces."
+        },
+        {
+          "id": "javascript/intl",
+          "title": "Formatting for Pakistan",
+          "detail": "Intl.NumberFormat and Intl.DateTimeFormat for PKR amounts, en-PK and ur-PK formats."
+        }
+      ],
+      "resources": [
+        {
+          "title": "The Modern JavaScript Tutorial",
+          "url": "https://javascript.info",
+          "type": "course"
+        },
+        {
+          "title": "JavaScript Guide (MDN)",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide",
+          "type": "docs"
+        },
+        {
+          "title": "Using the Fetch API (MDN)",
+          "url": "https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch",
+          "type": "docs"
+        },
+        {
+          "title": "Eloquent JavaScript",
+          "url": "https://eloquentjavascript.net",
+          "type": "book"
+        },
+        {
+          "title": "freeCodeCamp JavaScript curriculum",
+          "url": "https://www.freecodecamp.org/learn",
+          "type": "course"
+        },
+        {
+          "title": "Chrome DevTools documentation",
+          "url": "https://developer.chrome.com/docs/devtools",
+          "type": "docs"
+        },
+        {
+          "title": "JSONPlaceholder fake API",
+          "url": "https://jsonplaceholder.typicode.com",
+          "type": "tool"
+        },
+        {
+          "title": "JavaScript Interview Guide",
+          "url": "https://github.com/asimcreative/javascript-interview-guide",
+          "type": "guide"
+        }
+      ],
+      "milestone": "You can build an interactive page from scratch, load data from an API, handle errors, and debug it without copying code you do not understand.",
+      "projects": [
+        {
+          "id": "javascript/expense-tracker",
+          "title": "PKR expense tracker",
+          "description": "Add, edit and delete expenses with categories, monthly totals formatted as PKR, and data saved in localStorage."
+        },
+        {
+          "id": "javascript/quiz-app",
+          "title": "Quiz app",
+          "description": "A timed multiple-choice quiz (for example on Pakistan general knowledge) loaded from a JSON file, with a score screen."
+        },
+        {
+          "id": "javascript/api-dashboard",
+          "title": "API dashboard",
+          "description": "Show data from a free public API with search, loading states and friendly error messages when the network is slow."
+        }
+      ]
+    },
+    {
+      "id": "frontend-framework",
+      "title": "Frontend Framework",
+      "weeks": "4-6",
+      "summary": "Pick one of React or Vue, learn it well, and add TypeScript basics. Do not try to learn both at once.",
+      "tip": "React ki jobs zyada hain, Vue Laravel ke saath bohat aam hai. Dono achhe hain, bas ek chun kar mehnat karein.",
+      "topics": [
+        {
+          "id": "frontend-framework/choose",
+          "title": "Choose React or Vue",
+          "detail": "Look at local job posts and the stack you want to freelance in, then commit to one."
+        },
+        {
+          "id": "frontend-framework/components",
+          "title": "Components and props",
+          "detail": "Split a UI into small, reusable components with clear inputs."
+        },
+        {
+          "id": "frontend-framework/state",
+          "title": "State and events",
+          "detail": "Local state, lifting state up, and forms with controlled inputs."
+        },
+        {
+          "id": "frontend-framework/effects-data",
+          "title": "Data fetching",
+          "detail": "Load data from an API, cache it and handle loading and error states."
+        },
+        {
+          "id": "frontend-framework/routing",
+          "title": "Routing",
+          "detail": "Multiple pages, route parameters and protected routes."
+        },
+        {
+          "id": "frontend-framework/typescript",
+          "title": "TypeScript basics",
+          "detail": "Types for props, API responses and function parameters."
+        },
+        {
+          "id": "frontend-framework/build-deploy",
+          "title": "Build and deploy",
+          "detail": "Vite builds, environment variables and static hosting."
+        }
+      ],
+      "resources": [
+        {
+          "title": "React: Learn",
+          "url": "https://react.dev/learn",
+          "type": "docs"
+        },
+        {
+          "title": "Thinking in React",
+          "url": "https://react.dev/learn/thinking-in-react",
+          "type": "guide"
+        },
+        {
+          "title": "Vue.js guide",
+          "url": "https://vuejs.org/guide/introduction.html",
+          "type": "docs"
+        },
+        {
+          "title": "TypeScript handbook",
+          "url": "https://www.typescriptlang.org/docs/handbook/intro.html",
+          "type": "docs"
+        },
+        {
+          "title": "Vite guide",
+          "url": "https://vite.dev/guide/",
+          "type": "docs"
+        },
+        {
+          "title": "JavaScript frameworks and libraries (MDN)",
+          "url": "https://developer.mozilla.org/en-US/docs/Learn_web_development/Core/Frameworks_libraries",
+          "type": "course"
+        },
+        {
+          "title": "React Interview Guide",
+          "url": "https://github.com/asimcreative/react-interview-guide",
+          "type": "guide"
+        }
+      ],
+      "milestone": "You can build a multi-page single-page app with routing, typed API data and a production build deployed online.",
+      "projects": [
+        {
+          "id": "frontend-framework/shop-catalogue",
+          "title": "Shop catalogue with cart",
+          "description": "A product catalogue for a clothing brand with filters, a cart, PKR totals and a cash on delivery checkout form."
+        },
+        {
+          "id": "frontend-framework/portfolio-v2",
+          "title": "Portfolio, version 2",
+          "description": "Rebuild your portfolio with the framework, add a projects page loaded from JSON and deploy it."
+        }
+      ]
     }
   ]
 }
