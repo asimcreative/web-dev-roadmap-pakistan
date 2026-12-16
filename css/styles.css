@@ -165,6 +165,17 @@ h3 {
 .header-link {
   padding: 6px 10px;
   font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+.brand-text {
+  overflow-wrap: normal;
+}
+
+@media (max-width: 420px) {
+  .header-link {
+    display: none;
+  }
 }
 
 .icon-button {
