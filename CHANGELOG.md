@@ -1,0 +1,15 @@
+# Changelog
+
+All notable changes to this project are documented in this file.
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
+
+## 1.0.0 - 2026-12-16
+
+### Added
+
+- Nine-stage roadmap for web developers in Pakistan: foundations, HTML and CSS, JavaScript, a frontend framework, PHP, databases, Laravel, DevOps basics, and freelancing and career.
+- 94 checklist items (topics and projects), 67 free resources, a milestone and a Roman Urdu tip for every stage.
+- Project ideas with a Pakistani focus: PKR prices and totals, Urdu and right-to-left pages, cash on delivery, CNIC and mobile validation, cPanel and VPS deployment.
+- Interactive checklist on GitHub Pages with progress in localStorage, per-stage progress, a next-up hint, hide completed, export, import and reset, and light and dark themes.
+- `ROADMAP.md` built from `data/roadmap.json` with `npm run build`.
+- `npm test`: data validation, progress logic, Markdown sync and page checks. `npm run links` checks resource links online.
