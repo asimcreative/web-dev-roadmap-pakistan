@@ -2,10 +2,10 @@
 
 **A free, step-by-step roadmap to become a web developer in Pakistan: HTML, CSS, JavaScript, React or Vue, PHP, MySQL, Laravel, DevOps basics and freelancing.** Every stage has free learning resources, a clear milestone and practical projects with a Pakistani touch (PKR, Urdu and RTL, cash on delivery, cPanel hosting). Use the interactive checklist to track your progress.
 
+[![CI](https://github.com/asimcreative/web-dev-roadmap-pakistan/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/web-dev-roadmap-pakistan/actions/workflows/ci.yml)
 [![Live demo](https://img.shields.io/badge/demo-live-0b6b3a.svg)](https://asimcreative.github.io/web-dev-roadmap-pakistan/)
 [![Stages: 9](https://img.shields.io/badge/stages-9-success.svg)](ROADMAP.md)
 [![Checklist items: 94](https://img.shields.io/badge/checklist-94%20items-blue.svg)](ROADMAP.md)
-[![Tests: node --test](https://img.shields.io/badge/tests-node%20--test-brightgreen.svg)](#development)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 **Live checklist:** https://asimcreative.github.io/web-dev-roadmap-pakistan/
