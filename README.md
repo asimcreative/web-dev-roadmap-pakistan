@@ -1,10 +1,12 @@
-# Web Developer Roadmap for Pakistan
+# Web Developer Roadmap for Pakistan: free step-by-step plan from HTML to Laravel and freelancing
 
-**A free, step-by-step roadmap to become a web developer in Pakistan: HTML, CSS, JavaScript, React or Vue, PHP, MySQL, Laravel, DevOps basics and freelancing.** Every stage has free learning resources, a clear milestone and practical projects with a Pakistani touch (PKR, Urdu and RTL, cash on delivery, cPanel hosting). Use the interactive checklist to track your progress.
+Web Developer Roadmap for Pakistan is a free, open-source learning plan for beginners in Pakistan that takes you step by step through HTML, CSS, JavaScript, React or Vue, PHP, MySQL, Laravel, DevOps basics and freelancing. Every stage has free learning resources, a clear milestone and practical projects with a Pakistani touch (PKR, Urdu and RTL, cash on delivery, cPanel hosting), and an interactive checklist tracks your progress. Built by [Muhammad Asim Saleem](https://www.asimsaleem.dev).
+
+**Live checklist: https://asimcreative.github.io/web-dev-roadmap-pakistan/** · **Read on GitHub:** [ROADMAP.md](ROADMAP.md) · Run it locally: `git clone https://github.com/asimcreative/web-dev-roadmap-pakistan.git && cd web-dev-roadmap-pakistan && npm start`
 
 [![CI](https://github.com/asimcreative/web-dev-roadmap-pakistan/actions/workflows/ci.yml/badge.svg)](https://github.com/asimcreative/web-dev-roadmap-pakistan/actions/workflows/ci.yml) [![Live demo](https://img.shields.io/badge/demo-live-0b6b3a.svg)](https://asimcreative.github.io/web-dev-roadmap-pakistan/) [![Stages: 9](https://img.shields.io/badge/stages-9-success.svg)](ROADMAP.md) [![Checklist items: 94](https://img.shields.io/badge/checklist-94%20items-blue.svg)](ROADMAP.md) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**Live checklist:** https://asimcreative.github.io/web-dev-roadmap-pakistan/ **Read on GitHub:** [ROADMAP.md](ROADMAP.md)
+![Web Developer Roadmap for Pakistan: progress ring, stage links and the Foundations stage with topics, free resources and a milestone](docs/screenshot.png)
 
 > **Tip:** Ye roadmap ek saal ka plan hai agar aap roz taqreeban do ghante dete hain. Jaldi mat karein, har stage ka project khud banayein, aur GitHub par roz commit karein.
 
@@ -71,6 +73,7 @@ js/app.js             rendering and browser wiring
 css/styles.css        light and dark themes, mobile first
 scripts/              local server, Markdown builder, link checker
 tests/                node:test suites
+docs/screenshot.png   preview image for the README and social cards
 ```
 
 ## Contributing
@@ -84,15 +87,25 @@ Suggestions are welcome, especially better free resources and project ideas from
 
 ## FAQ
 
-**Should I learn React or Vue?** Either is fine. React has more job posts; Vue is very common with Laravel. Pick one in stage 4 and stick with it until you have built two projects.
+### Should I learn React or Vue?
 
-**Why PHP and Laravel instead of only JavaScript?** PHP and Laravel are in high demand in Pakistani software houses and with international freelance clients, and most shared hosting runs PHP. Stages 1 to 4 give you JavaScript skills too, so you keep both doors open.
+Either is fine. React has more job posts; Vue is very common with Laravel. Pick one in stage 4 and stick with it until you have built two projects.
 
-**I already know HTML and CSS. Can I skip ahead?** Yes. Tick the items you already know (or use "Mark whole stage as done") and start where it gets new for you.
+### Why PHP and Laravel instead of only JavaScript?
 
-**Are the time estimates realistic?** They assume about two hours of focused study a day. Faster or slower is fine. Finishing the projects matters more than the calendar.
+PHP and Laravel are in high demand in Pakistani software houses and with international freelance clients, and most shared hosting runs PHP. Stages 1 to 4 give you JavaScript skills too, so you keep both doors open.
 
-**Does the checklist send my data anywhere?** No. There are no analytics or trackers. Progress stays in your browser unless you export it.
+### I already know HTML and CSS. Can I skip ahead?
+
+Yes. Tick the items you already know (or use "Mark whole stage as done") and start where it gets new for you.
+
+### Are the time estimates realistic?
+
+They assume about two hours of focused study a day. Faster or slower is fine. Finishing the projects matters more than the calendar.
+
+### Does the checklist send my data anywhere?
+
+No. There are no analytics or trackers. Progress stays in your browser unless you export it.
 
 ## License
 
