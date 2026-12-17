@@ -87,8 +87,8 @@ h3 {
 }
 
 .wrap {
-  width: min(1120px, 100% - 32px);
-  margin-inline: auto;
+  width: 100%;
+  padding-inline: clamp(16px, 3vw, 48px);
 }
 
 .visually-hidden {
@@ -605,3 +605,56 @@ h1 {
 .footer-row p {
   margin: 4px 0;
 }
+/* About and FAQ */
+
+.about {
+  padding-top: 8px;
+  padding-bottom: 56px;
+}
+
+.about h2 {
+  margin: 0 0 10px;
+  font-size: 1.4rem;
+  letter-spacing: -0.01em;
+}
+
+.about-intro {
+  padding-top: 28px;
+  border-top: 1px solid var(--border);
+}
+
+.about-intro p {
+  margin: 0;
+  color: var(--muted);
+}
+
+.about .faq-title {
+  margin-top: 32px;
+}
+
+.faq {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+  gap: 16px;
+  margin-top: 14px;
+}
+
+.faq-item {
+  min-width: 0;
+  padding: 16px 18px;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.faq-item h3 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+}
+
+.faq-item p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
