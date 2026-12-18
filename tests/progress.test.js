@@ -118,3 +118,10 @@ test('import accepts a plain array and rejects bad files', () => {
   assert.throws(() => importProgress('{"done": "js/dom"}', roadmap), /list of completed items/);
   assert.throws(() => importProgress('[1, 2]', roadmap), /list of completed items/);
 });
+
+test('import refuses a file whose items are all unknown instead of wiping progress', () => {
+  assert.throws(() => importProgress('["other/a","other/b"]', roadmap), /None of the items/);
+  assert.throws(() => importProgress('{"done": ["laravel/eloquent"]}', roadmap), /None of the items/);
+  assert.equal(importProgress('{"done": []}', roadmap).size, 0);
+  assert.deepEqual([...importProgress('["other/a"]')], ['other/a']);
+});

@@ -97,7 +97,9 @@ export function exportProgress(done, savedAt = new Date().toISOString()) {
 
 /**
  * Parses a backup file. Accepts the export format or a plain array of ids.
- * Unknown ids are dropped when a roadmap is given. Throws on invalid input.
+ * Unknown ids are dropped when a roadmap is given. Throws on invalid input,
+ * and when the file lists items but none of them are in the roadmap (a
+ * different file was picked), so existing progress is not wiped by mistake.
  */
 export function importProgress(text, roadmap) {
   let parsed;
@@ -111,5 +113,10 @@ export function importProgress(text, roadmap) {
     throw new Error('The file does not contain a list of completed items.');
   }
   const done = new Set(ids);
-  return roadmap ? prune(done, roadmap) : done;
+  if (!roadmap) return done;
+  const known = prune(done, roadmap);
+  if (done.size > 0 && known.size === 0) {
+    throw new Error('None of the items in the file are part of this roadmap. Your progress was not changed.');
+  }
+  return known;
 }

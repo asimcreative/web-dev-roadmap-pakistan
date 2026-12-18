@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented in this file. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## Unreleased
+
+### Fixed
+
+- Importing a JSON file whose items are all unknown to the roadmap (for example the wrong file) now shows an error and keeps your progress, instead of silently replacing it with nothing.
+
 ## 1.0.0 - 2026-12-16
 
 ### Added
