@@ -59,6 +59,7 @@ Browsers block `fetch()` on `file://` URLs, so use the small built-in server ins
 ## Development
 
 ```bash
+npm install          # once, for jsdom (the page script is tested in it)
 npm test             # data validation, progress logic, Markdown sync, page checks
 npm run build        # rebuild ROADMAP.md from data/roadmap.json
 npm run links        # check every resource link (needs internet access)
