@@ -1,7 +1,7 @@
 // Renders the roadmap as an interactive checklist. Progress is kept in
 // localStorage through the pure helpers in progress.js.
 
-import { exportProgress, importProgress, loadProgress, nextUp, saveProgress, setDone, setStageDone, stats } from './progress.js';
+import { STORAGE_KEY, exportProgress, importProgress, loadProgress, nextUp, saveProgress, setDone, setStageDone, stats } from './progress.js';
 
 const THEME_KEY = 'web-dev-roadmap-pk:theme';
 const HIDE_KEY = 'web-dev-roadmap-pk:hide-done';
@@ -202,6 +202,18 @@ function bindChecklist() {
   });
 }
 
+/**
+ * Follows changes made in another tab. Every save writes the whole list, so a
+ * tab with an old copy would otherwise undo what was ticked in the other one.
+ */
+function bindOtherTabs() {
+  window.addEventListener('storage', (event) => {
+    if (event.key !== null && event.key !== STORAGE_KEY) return; // null: storage was cleared
+    state.done = loadProgress(storage, state.roadmap);
+    refresh();
+  });
+}
+
 /* Export, import, reset and hide completed */
 
 function bindTools() {
@@ -267,6 +279,7 @@ async function main() {
   renderStages(state.roadmap);
   bindChecklist();
   bindTools();
+  bindOtherTabs();
   refresh();
   if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
   if (!storage) setStatus('This browser blocks storage, so progress will not be remembered. Use Export to keep a copy.');
