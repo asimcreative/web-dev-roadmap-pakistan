@@ -181,6 +181,19 @@ function persist() {
   }
 }
 
+/**
+ * "Hide completed" removes an item, or a whole finished stage, as soon as it is
+ * done. Without this the keyboard focus goes with it and Tab starts again at
+ * the top of the page. CSS does the hiding, see .hide-done in styles.css.
+ */
+function keepFocus(control) {
+  if (!document.body.classList.contains('hide-done')) return;
+  if (!control.closest('li[data-done="true"], .stage[data-complete="true"]')) return;
+  const open = [...document.querySelectorAll('input[data-item]:not(:checked)')];
+  const next = open.find((input) => control.compareDocumentPosition(input) & Node.DOCUMENT_POSITION_FOLLOWING);
+  (next ?? open.at(-1) ?? $('#hide-done')).focus();
+}
+
 function bindChecklist() {
   $('#stages').addEventListener('change', (event) => {
     const input = event.target.closest('input[data-item]');
@@ -188,6 +201,7 @@ function bindChecklist() {
     state.done = setDone(state.done, input.dataset.item, input.checked);
     persist();
     refresh();
+    keepFocus(input);
   });
 
   $('#stages').addEventListener('click', (event) => {
@@ -198,6 +212,7 @@ function bindChecklist() {
     state.done = setStageDone(state.done, stage, !complete);
     persist();
     refresh();
+    keepFocus(button);
     setStatus(complete ? `${stage.title} marked as not done.` : `${stage.title} marked as done.`);
   });
 }

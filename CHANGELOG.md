@@ -8,6 +8,7 @@ All notable changes to this project are documented in this file. The format foll
 
 - Importing a JSON file whose items are all unknown to the roadmap (for example the wrong file) now shows an error and keeps your progress, instead of silently replacing it with nothing.
 - With the checklist open in two tabs, ticking an item in one tab undid what was ticked in the other. Open tabs now follow each other, so no progress is lost.
+- Keyboard: with "Hide completed" on, ticking an item or marking a whole stage as done hides it, and the focus was lost, so Tab started again at the top of the page. The focus now moves to the next open item.
 
 ## 1.0.0 - 2026-12-16
 

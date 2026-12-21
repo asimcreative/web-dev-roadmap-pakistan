@@ -8,7 +8,7 @@ import { STORAGE_KEY } from '../js/progress.js';
 const read = (path) => readFileSync(new URL(`../${path}`, import.meta.url), 'utf8');
 const { window } = new JSDOM(read('index.html'), { url: 'https://example.com/' });
 const { document, localStorage } = window;
-const globals = { window, document, localStorage, location: window.location };
+const globals = { window, document, localStorage, location: window.location, Node: window.Node };
 for (const [name, value] of Object.entries(globals)) {
   Object.defineProperty(globalThis, name, { value, configurable: true, writable: true });
 }
@@ -49,4 +49,34 @@ test('other keys and broken data from another tab are harmless', () => {
   assert.equal(first.checked, true);
   changeInOtherTab(STORAGE_KEY, '{broken');
   assert.equal(first.checked, false);
+});
+
+test('with "Hide completed" on, focus moves on from an item that disappears', () => {
+  const hide = document.querySelector('#hide-done');
+  const [first, second] = boxes();
+  first.focus();
+  first.click();
+  assert.equal(document.activeElement, first, 'nothing is hidden yet, so the focus stays');
+
+  hide.click();
+  second.focus();
+  second.click();
+  assert.equal(document.activeElement, boxes()[2]);
+
+  // Finishing a stage hides its button too: go to the first item of the next stage.
+  const [stageOne, stageTwo] = document.querySelectorAll('.stage');
+  stageOne.querySelector('.stage-toggle').focus();
+  stageOne.querySelector('.stage-toggle').click();
+  assert.equal(document.activeElement, stageTwo.querySelector('input[data-item]'));
+
+  // Last open item: nothing follows, so go back; with everything done, use the switch.
+  const last = boxes().at(-1);
+  last.focus();
+  last.click();
+  assert.equal(document.activeElement, boxes().at(-2));
+  for (const button of document.querySelectorAll('.stage-toggle')) {
+    if (button.closest('.stage').dataset.complete === 'false') button.click();
+  }
+  assert.equal(document.activeElement, hide);
+  hide.click();
 });
