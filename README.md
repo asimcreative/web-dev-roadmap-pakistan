@@ -51,7 +51,7 @@ Your progress is stored only in your browser's localStorage. Clearing site data 
 ```bash
 git clone https://github.com/asimcreative/web-dev-roadmap-pakistan.git
 cd web-dev-roadmap-pakistan
-npm start            # http://localhost:8080
+npm start            # http://127.0.0.1:8080 (HOST=0.0.0.0 opens it to your network)
 ```
 
 Browsers block `fetch()` on `file://` URLs, so use the small built-in server instead of opening `index.html` directly. There are no dependencies to install.
