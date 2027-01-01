@@ -4,6 +4,10 @@ All notable changes to this project are documented in this file. The format foll
 
 ## Unreleased
 
+### Fixed
+
+- With "Hide completed" on, the stage links at the top did nothing for a finished stage, and a shared link to it did not show it. A followed link now shows that stage.
+
 ### Security
 
 - `npm start` listened on all network interfaces and served every file in the folder, so anyone on the same network could read the repository, `.git` included. It now listens on `127.0.0.1` (`HOST=0.0.0.0` opts in to network access) and never serves paths with a dot segment. New tests cover both.
