@@ -80,3 +80,26 @@ test('with "Hide completed" on, focus moves on from an item that disappears', ()
   assert.equal(document.activeElement, hide);
   hide.click();
 });
+
+test('with "Hide completed" on, a link to a finished stage still shows it', () => {
+  const style = document.createElement('style');
+  style.textContent = read('css/styles.css');
+  document.head.append(style);
+  const hide = document.querySelector('#hide-done');
+  const section = document.querySelector('.stage');
+  const display = () => window.getComputedStyle(section).display;
+
+  section.querySelector('.stage-toggle').click();
+  hide.click();
+  assert.equal(display(), 'none');
+  document.querySelector(`#stage-nav a[href="#${section.id}"]`).click();
+  assert.notEqual(display(), 'none');
+
+  // Finishing it again hides it as before.
+  section.querySelector('input[data-item]').click();
+  section.querySelector('input[data-item]').click();
+  assert.equal(display(), 'none');
+
+  hide.click();
+  style.remove();
+});

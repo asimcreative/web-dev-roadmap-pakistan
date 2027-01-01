@@ -194,11 +194,31 @@ function keepFocus(control) {
   (next ?? open.at(-1) ?? $('#hide-done')).focus();
 }
 
+/** A followed link shows its stage even when "Hide completed" would hide it. */
+function showLinked(hash) {
+  for (const section of document.querySelectorAll('.stage')) {
+    section.toggleAttribute('data-linked', `#${section.id}` === hash);
+  }
+}
+
+function bindLinks() {
+  // On click, before the browser scrolls: a hidden section cannot be scrolled to.
+  document.addEventListener('click', (event) => {
+    const link = event.target.closest('a[href^="#"]');
+    if (link) showLinked(link.getAttribute('href'));
+  });
+  window.addEventListener('hashchange', () => {
+    showLinked(location.hash);
+    document.getElementById(location.hash.slice(1))?.scrollIntoView();
+  });
+}
+
 function bindChecklist() {
   $('#stages').addEventListener('change', (event) => {
     const input = event.target.closest('input[data-item]');
     if (!input) return;
     state.done = setDone(state.done, input.dataset.item, input.checked);
+    input.closest('.stage').removeAttribute('data-linked');
     persist();
     refresh();
     keepFocus(input);
@@ -210,6 +230,7 @@ function bindChecklist() {
     const stage = state.roadmap.stages.find((item) => item.id === button.dataset.stage);
     const complete = stats(state.roadmap, state.done).stages[stage.id].complete;
     state.done = setStageDone(state.done, stage, !complete);
+    button.closest('.stage').removeAttribute('data-linked');
     persist();
     refresh();
     keepFocus(button);
@@ -295,7 +316,9 @@ async function main() {
   bindChecklist();
   bindTools();
   bindOtherTabs();
+  bindLinks();
   refresh();
+  showLinked(location.hash);
   if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
   if (!storage) setStatus('This browser blocks storage, so progress will not be remembered. Use Export to keep a copy.');
 }

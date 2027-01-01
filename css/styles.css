@@ -528,7 +528,7 @@ h1 {
   display: none;
 }
 
-.hide-done .stage[data-complete='true'] {
+.hide-done .stage[data-complete='true']:not([data-linked]) {
   display: none;
 }
 
